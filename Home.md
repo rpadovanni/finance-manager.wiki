@@ -11,10 +11,9 @@
 * 🌐 External Integrations [🔗](https://github.com/rpadovanni/finance-manager/wiki/02.-Stack-&-External-APIs#-external-integrations)
 
 ### 03. Arquitecture [🔗](https://github.com/rpadovanni/finance-manager/wiki/03.-Arquitecture)
-* 🏗️ Application Architecture [🔗](https://github.com/rpadovanni/finance-manager/wiki/03.-Arquitecture#%EF%B8%8F-application-architecture)
 
 ### 04. Use Cases [🔗](https://github.com/rpadovanni/finance-manager/wiki/04.-Use-Cases)
-* 💻 Use Cases [🔗](https://github.com/rpadovanni/finance-manager/wiki/04.-Use-Cases#-use-cases)
 
 ### 05. Installlation & Setup [🔗](https://github.com/rpadovanni/finance-manager/wiki/05.-Installlation-&-Setup)
-* Project Setup and Installation Guide [🔗](https://github.com/rpadovanni/finance-manager/wiki/05.-Installlation-&-Setup#project-setup-and-installation-guide)
+
+### 06. Test Plan [🔗](https://github.com/rpadovanni/finance-manager/wiki/06.-Test-Plan)
